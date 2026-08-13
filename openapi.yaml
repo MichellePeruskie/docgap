@@ -1,0 +1,32 @@
+openapi: 3.0.3
+
+info:
+  title: DocGap Test API
+  version: 1.0.0
+
+paths:
+  /users:
+    get:
+      summary: List users
+      responses:
+        "200":
+          description: Successful response
+
+    post:
+      summary: Create a user
+      responses:
+        "201":
+          description: User created
+
+  /users/{id}:
+    get:
+      summary: Get a user by ID
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Successful response
